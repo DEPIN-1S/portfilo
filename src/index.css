@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0B0B0B;
+  --color-secondary: #B0B0B0;
+  --color-tertiary: #151515;
+  --color-black-100: #101010;
+  --color-black-200: #050505;
+  --color-white-100: #F5F5F5;
+  --shadow-card: 0px 35px 120px -15px #1a1a1a;
+  --breakpoint-xs: 450px;
+  --image-hero-pattern: url('/src/assets/herobg.png');
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+}
+
+.hash-span {
+  margin-top: -100px;
+  padding-bottom: 100px;
+  display: block;
+}
+
+.black-gradient {
+  background: #000000;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right,
+      #434343,
+      #000000);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right,
+      #434343,
+      #000000);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.gold-gradient {
+  background: #D4AF37;
+  background: linear-gradient(-90deg, #D4AF37 0%, #F5F5F5 100%);
+  background: -webkit-linear-gradient(-90deg,
+      #D4AF37 0%,
+      #F5F5F5 100%);
+}
+
+.green-pink-gradient {
+  background: "#D4AF37";
+  background: linear-gradient(90.13deg, #D4AF37 0%, #F5F5F5 50%, #D4AF37 100%);
+  background: -webkit-linear-gradient(90.13deg,
+      #D4AF37 0%,
+      #F5F5F5 50%,
+      #D4AF37 100%);
+}
+
+.orange-text-gradient {
+  background: #CD7F32;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to top,
+      #CD7F32,
+      #F5F5F5);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to top,
+      #CD7F32,
+      #F5F5F5);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.green-text-gradient {
+  background: #C0C0C0;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to top,
+      #C0C0C0,
+      #F5F5F5);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to top,
+      #C0C0C0,
+      #F5F5F5);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.blue-text-gradient {
+  background: #4682B4;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to bottom,
+      #4682B4,
+      #E0E0E0);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to bottom,
+      #4682B4,
+      #E0E0E0);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.pink-text-gradient {
+  background: #B76E79;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to top,
+      #B76E79,
+      #F5F5F5);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to top,
+      #B76E79,
+      #F5F5F5);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Canvas Container Reset */
+canvas {
+  touch-action: none;
+}
